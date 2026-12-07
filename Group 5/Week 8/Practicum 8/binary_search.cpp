@@ -53,7 +53,7 @@ int linearSearch(const int arr[], size_t size, int target) {
 }
 
 int main() {
-    constexpr size_t SIZE = 30; // BS - [1; 15], LS - [1; 100000]
+    constexpr size_t SIZE = 30; // BS - [1; 15], LS - [1; 100000], ако размерът не е 30, а 100 000
     int arr[SIZE] = {
         2, 6, 9, 10, 14, 18, 19, 19, 23, 29,
         34, 39, 39, 45, 49, 54, 58, 64, 65, 67,
