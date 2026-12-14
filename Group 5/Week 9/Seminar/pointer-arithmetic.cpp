@@ -16,7 +16,7 @@ int main() {
     std::cout << std::endl;
 
     // "pointer to array of 3 ints"
-    int(*ptr3)[3] = &arr;
+    int (*ptr3)[3] = &arr;
     std::cout << ptr3 << std::endl;
     std::cout << ptr3 + 1 << std::endl;
     std::cout << std::endl;
