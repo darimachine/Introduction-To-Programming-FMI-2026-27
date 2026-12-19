@@ -13,6 +13,8 @@ _Материали на група 5_
 | **[06](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%206)**                       | Масиви и функции. Подготовка за контролно 1.                                                                                                                    |
 | **[07](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%207)**                       | Многомерни масиви                                                                                                                                               |
 | **[08](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%208)**                       | Памет. Побитови оператори.                                                                                                                                      |
+| **[08](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%209)**                       | Памет. Указатели.                                                                                                                                               |
+| **[08](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%210)**                       | Низове. Работа с файлове.                                                                                                                                       |
 
 ### Допълнителни материали
 
