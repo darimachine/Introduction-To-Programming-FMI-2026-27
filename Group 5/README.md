@@ -15,6 +15,7 @@ _Материали на група 5_
 | **[08](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%208)**                       | Памет. Побитови оператори.                                                                                                                                      |
 | **[08](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%209)**                       | Памет. Указатели.                                                                                                                                               |
 | **[08](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%210)**                       | Низове. Работа с файлове.                                                                                                                                       |
+| **[08](https://github.com/darimachine/Introduction-To-Programming-FMI-2026-27/tree/main/Group%205/Week%211)**                       | Динамична памет.                                                                                                                                                |
 
 ### Допълнителни материали
 
