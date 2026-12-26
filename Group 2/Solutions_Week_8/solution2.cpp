@@ -1,14 +1,15 @@
 #include <iostream>
 using namespace std;
 void printCountOfCharacters(const char text[1001]);
+const int MAX_VALUE = 1001;
 int main() {
-    char text[1001];
-    cin.getline(text, 1001);
+    char text[MAX_VALUE];
+    cin.getline(text, MAX_VALUE);
     printCountOfCharacters(text);
     return 0;
 }
 
-void printCountOfCharacters(const char text[1001]) {
+void printCountOfCharacters(const char text[MAX_VALUE]) {
     int countOfVowels = 0;
     int countOfConsonants = 0;
     int countOfDigits = 0;

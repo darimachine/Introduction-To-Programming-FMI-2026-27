@@ -16,7 +16,7 @@ int main() {
 
     char upperText[MAX_VALUE];
     char lowerText[MAX_VALUE];
-    strcmp
+
     strcpy(upperText, text);
     strcpy(lowerText, text);
 
@@ -30,8 +30,7 @@ int main() {
 }
 
 bool isLetter(char ch) {
-    return (ch >= 'a' && ch <= 'z') ||
-           (ch >= 'A' && ch <= 'Z');
+    return (ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z');
 }
 
 bool isLowerCase(char ch) {
@@ -43,7 +42,7 @@ bool isUpperCase(char ch) {
 }
 
 void toLowerCase(char text[]) {
-    for (int i = 0; text[i] != '\0'; ++i) {
+    for (int i = 0; text[i] != '\0'; i++) {
         if (isUpperCase(text[i])) {
             text[i] += 'a' - 'A';
         }
@@ -51,7 +50,7 @@ void toLowerCase(char text[]) {
 }
 
 void toUpperCase(char text[]) {
-    for (int i = 0; text[i] != '\0'; ++i) {
+    for (int i = 0; text[i] != '\0'; i++) {
         if (isLowerCase(text[i])) {
             text[i] -= 'a' - 'A';
         }
